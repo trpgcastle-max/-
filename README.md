@@ -17,6 +17,11 @@
 | `DESIGN.md` | 1단계 MVP 설계서 + Claude Code · Codex 마스터 작업 지시서 전문 |
 | `CLAUDE.md` | Claude Code / Codex가 이 레포를 열었을 때 바로 따를 규칙 요약 |
 | `docs/PHASE1-ISSUE.md` | Phase 1 이슈 본문(체크리스트·완료 기준) |
+| `AGENTS.md` | Codex용 안내 (규칙 원본은 `CLAUDE.md`) |
+| `docs/ROADMAP.md` | 전체 지도 1페이지 — 6개 항목의 `지금 단계 / 다음 한 수` |
+| `docs/BACKLOG.md` | 지금 당장 하지 않을 아이디어 보관함 |
+| `docs/TASK-TEMPLATE.md` | 에이전트에게 주는 작업 지시서 6칸 템플릿 |
+| `docs/learnings/` | 유튜브·SNS에서 배운 기법 3줄 노트 (주 1회 월요일 30분 리뷰) |
 
 ---
 

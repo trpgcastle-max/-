@@ -119,3 +119,31 @@ docs/                문서(이슈 본문 등)
 ## 9. 작업 순서
 
 Phase 1 → 2 → 3 순서 고정. 각 Phase의 범위를 넘어서는 기능(자동 예약 발행 API 연동, Meta 심사, 이미지 생성 등)은 만들지 말고 **다음 Phase 후보로 메모**만 남깁니다. Phase 1 체크리스트는 [docs/PHASE1-ISSUE.md](./docs/PHASE1-ISSUE.md)에 있습니다.
+
+## 10. 오케스트레이터 상시 규칙 — 매 작업 전에 이 5줄을 확인
+
+> 기억은 머리가 아니라 레포 안 파일이 맡습니다. Codex도 같은 규칙을 따릅니다([AGENTS.md](./AGENTS.md)).
+> 세부는 [ROADMAP](./docs/ROADMAP.md)(전체 지도) · [BACKLOG](./docs/BACKLOG.md)(지금 안 할 것) · [TASK-TEMPLATE](./docs/TASK-TEMPLATE.md)(지시서 6칸) · [learnings](./docs/learnings/README.md)(3줄 학습 노트).
+
+1. 작업은 `docs/ROADMAP.md`의 "다음 한 수"에서만 꺼낸다.
+2. 한 번에 이슈 1개·PR 1개.
+3. 새로 배운 기법은 `docs/learnings/`에 3줄로 남긴다.
+4. 범위 밖 아이디어는 `docs/BACKLOG.md`에만 적고 손대지 않는다.
+5. 끝나면 "한 일 / 안 한 일 / 막힌 것"으로 보고한다.
+
+### 작업 시작 30초 체크
+
+- [ ] `docs/ROADMAP.md`에서 이번 "다음 한 수" 한 줄을 확인했다.
+- [ ] `docs/TASK-TEMPLATE.md` 6칸으로 지시서를 채웠다. (특히 `[완료 기준]`)
+- [ ] `docs/BACKLOG.md`는 읽기만 했다. 거기 있는 기능은 만들지 않는다.
+- [ ] 끝난 뒤 `ROADMAP.md`의 `지금 단계`를 갱신했다.
+
+### 보고 형식 (고정)
+
+```
+한 일: (PR 링크 + 실제로 바뀐 것)
+안 한 일: (의도적으로 안 한 것, 다음 Phase로 넘긴 것)
+막힌 것: (에러·권한·결정이 필요한 것. 없으면 "없음")
+```
+
+"완료"는 `[완료 기준]`을 실제로 통과했을 때만 씁니다. 확인하지 못했으면 "확인 못 함"이라고 씁니다.
